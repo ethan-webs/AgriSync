@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriSync - Data-Driven Farming for a Growing World</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <span class="top-bar-text">Increase Yield by up to 15%.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <div class="logo">
+                        <i class="fas fa-seedling"></i>
+                        <i class="fas fa-microchip"></i>
+                        <span>AgriSync</span>
+                    </div>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#technology">Technology</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#solutions">Solutions</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#case-studies">Case Studies</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact Sales</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="hero-title">Data-Driven Farming for a Growing World</h1>
+                    <p class="hero-subtitle">Transform your agricultural operations with real-time IoT sensors, satellite imagery, and AI-powered insights that optimize every aspect of your farming.</p>
+                    <button class="btn btn-primary btn-lg cta-button">Request a Demo</button>
+                </div>
+                <div class="col-lg-6">
+                    <div class="dashboard-container">
+                        <div class="dashboard-header">
+                            <h3>Live Field Data</h3>
+                            <span class="status-indicator"></span>
+                        </div>
+                        <div class="dashboard-grid">
+                            <div class="metric-card">
+                                <div class="metric-icon">
+                                    <i class="fas fa-tint"></i>
+                                </div>
+                                <div class="metric-content">
+                                    <div class="metric-value" id="soil-moisture">68%</div>
+                                    <div class="metric-label">Soil Moisture</div>
+                                </div>
+                            </div>
+                            <div class="metric-card">
+                                <div class="metric-icon">
+                                    <i class="fas fa-thermometer-half"></i>
+                                </div>
+                                <div class="metric-content">
+                                    <div class="metric-value" id="temperature">24°C</div>
+                                    <div class="metric-label">Temperature</div>
+                                </div>
+                            </div>
+                            <div class="metric-card">
+                                <div class="metric-icon">
+                                    <i class="fas fa-heartbeat"></i>
+                                </div>
+                                <div class="metric-content">
+                                    <div class="metric-value" id="crop-health">92%</div>
+                                    <div class="metric-label">Crop Health</div>
+                                </div>
+                            </div>
+                            <div class="metric-card">
+                                <div class="metric-icon">
+                                    <i class="fas fa-cloud-rain"></i>
+                                </div>
+                                <div class="metric-content">
+                                    <div class="metric-value" id="humidity">45%</div>
+                                    <div class="metric-label">Humidity</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="field-map">
+                            <div class="map-placeholder">
+                                <i class="fas fa-map-marked-alt"></i>
+                                <p>Field 3A - 45 Acres</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="technology">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">How It Works</h2>
+                    <p class="section-subtitle">Our comprehensive IoT platform combines cutting-edge hardware, satellite technology, and AI to revolutionize farming</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-satellite"></i>
+                        </div>
+                        <h3>Smart Sensors</h3>
+                        <p>Deploy wireless IoT sensors across your fields to monitor soil moisture, temperature, pH levels, and nutrient content in real-time.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-satellite-dish"></i>
+                        </div>
+                        <h3>Satellite Imagery</h3>
+                        <p>Access high-resolution satellite data for crop health monitoring, yield prediction, and field mapping with weekly updates.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>AI-Powered Platform</h3>
+                        <p>Our machine learning algorithms analyze data patterns to provide actionable insights and automated recommendations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Study Section -->
+    <section class="case-study" id="case-studies">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Success Story</h2>
+                    <p class="section-subtitle">See how Greenfield Farms transformed their operations with AgriSync</p>
+                </div>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="case-study-content">
+                        <h3>Greenfield Farms - 500 Acres</h3>
+                        <p class="case-study-description">Located in Iowa's corn belt, Greenfield Farms implemented AgriSync across their entire operation to optimize irrigation and fertilizer application.</p>
+                        <div class="metrics-comparison">
+                            <div class="metric-item">
+                                <div class="metric-before">
+                                    <span class="metric-label">Water Usage</span>
+                                    <span class="metric-value">-23%</span>
+                                </div>
+                                <div class="metric-after">
+                                    <span class="metric-label">Water Saved</span>
+                                </div>
+                            </div>
+                            <div class="metric-item">
+                                <div class="metric-before">
+                                    <span class="metric-label">Crop Yield</span>
+                                    <span class="metric-value">+18%</span>
+                                </div>
+                                <div class="metric-after">
+                                    <span class="metric-label">Yield Increase</span>
+                                </div>
+                            </div>
+                            <div class="metric-item">
+                                <div class="metric-before">
+                                    <span class="metric-label">Fertilizer Cost</span>
+                                    <span class="metric-value">-31%</span>
+                                </div>
+                                <div class="metric-after">
+                                    <span class="metric-label">Cost Reduction</span>
+                                </div>
+                            </div>
+                        </div>
+                        <blockquote class="testimonial-quote">
+                            "AgriSync helped us reduce water usage by 23% while increasing our corn yield by 18%. The ROI was evident within the first growing season."
+                            <cite>- John Mitchell, Farm Manager</cite>
+                        </blockquote>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="case-study-visual">
+                        <div class="before-after-chart">
+                            <div class="chart-container">
+                                <canvas id="yieldChart" width="400" height="300"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">What Farmers Say</h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"The real-time soil data has been a game-changer. We can now make irrigation decisions based on actual field conditions, not guesswork."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Sarah Chen</h4>
+                                <p>Organic Farm Owner, California</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"AgriSync's AI recommendations have helped us optimize our fertilizer application, saving thousands of dollars while improving soil health."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Mike Rodriguez</h4>
+                                <p>Wheat Farmer, Kansas</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"The satellite imagery feature gives us insights we never had before. We can spot problem areas early and take corrective action."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>David Thompson</h4>
+                                <p>Cotton Producer, Texas</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Integration Partners Section -->
+    <section class="integration-partners" id="solutions">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Integration Partners</h2>
+                    <p class="section-subtitle">Seamlessly connect with your existing farm equipment and systems</p>
+                </div>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-12">
+                    <div class="partners-grid">
+                        <div class="partner-logo">
+                            <i class="fas fa-tractor"></i>
+                            <span>John Deere</span>
+                        </div>
+                        <div class="partner-logo">
+                            <i class="fas fa-cogs"></i>
+                            <span>Case IH</span>
+                        </div>
+                        <div class="partner-logo">
+                            <i class="fas fa-tools"></i>
+                            <span>New Holland</span>
+                        </div>
+                        <div class="partner-logo">
+                            <i class="fas fa-seedling"></i>
+                            <span>Monsanto</span>
+                        </div>
+                        <div class="partner-logo">
+                            <i class="fas fa-leaf"></i>
+                            <span>Syngenta</span>
+                        </div>
+                        <div class="partner-logo">
+                            <i class="fas fa-flask"></i>
+                            <span>Bayer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="footer-section">
+                        <h4>Research & Resources</h4>
+                        <ul class="footer-links">
+                            <li><a href="#">White Papers</a></li>
+                            <li><a href="#">Case Studies</a></li>
+                            <li><a href="#">Research Papers</a></li>
+                            <li><a href="#">Webinars</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="footer-section">
+                        <h4>Support</h4>
+                        <ul class="footer-links">
+                            <li><a href="#">Dealer Login</a></li>
+                            <li><a href="#">Technical Support</a></li>
+                            <li><a href="#">Training Center</a></li>
+                            <li><a href="#">Documentation</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="footer-section">
+                        <h4>Contact</h4>
+                        <ul class="footer-links">
+                            <li><a href="#">Contact Sales</a></li>
+                            <li><a href="#">Request Demo</a></li>
+                            <li><a href="#">Partner Program</a></li>
+                            <li><a href="#">Careers</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="footer-bottom">© 2025 AgriSync. Developed by <a href="https://RiverTheme.com" target="_blank" rel="noopener noreferrer">RiverTheme</a>.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
